@@ -95,10 +95,11 @@ npm run dev
 
 ---
 
-## 📬 Contact
+## 👤 Author
 
-If you liked this project, feel free to connect with me on GitHub!
+**Ansh Singh**  
+Full Stack Developer | MERN Stack
 
----
-
-⭐ If you found this project helpful, consider giving it a star!
+- 🌐 GitHub: https://github.com/anshsingh1032  
+- 📧 Email: thansh1032@gmail.com  
+- 💼 LinkedIn: https://linkedin.com/in/ansh-singh-9592bb329
